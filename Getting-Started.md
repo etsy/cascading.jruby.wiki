@@ -40,3 +40,9 @@ Given all this setup, you can finally paste the word count example from the READ
      jruby -J-cp "build/lib/*" wordcount.rb README.md && less output/wordcount
 
 The salient point being that once you have all the dependencies you need on the CLASSPATH, cascading.jruby scripts behave like any other JRuby script.
+
+# Resources
+
+* [cascading.jruby RDoc](http://rubydoc.info/gems/cascading.jruby/0.0.10/frames)
+* [Cascading API](http://docs.cascading.org/cascading/2.0/javadoc/)
+* [Cascading User's Guide](http://docs.cascading.org/cascading/2.0/userguide/html/)
