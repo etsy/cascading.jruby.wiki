@@ -1,8 +1,8 @@
 ## Prerequisites
 
 * Java
-* Cascading and Hadoop on your CLASSPATH
 * JRuby
+* Cascading and Hadoop on your CLASSPATH
 
 ## Installation
 
@@ -16,9 +16,9 @@ However, this won't help you download the dependencies you require (Cascading an
 
 ## Prerequisites
 
-In addition to the prerequisites listed above, to run the samples, you'll also need:
-
+* Java
 * Ant
+* JRuby
 * Bundler
 
 Now install for local development, which will also allow you to run the samples:
