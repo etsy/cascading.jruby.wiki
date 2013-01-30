@@ -11,8 +11,6 @@ global cascade and flow registries.  A non-backwards compatible change was made
 to the contract of complete and draw which allowed the mechnism for propagating
 properties through a job to be righted and made more Hadoop-idiomatic.
 
-This release removes all the cruft associated with running jobs
-
 ## 0.0.9 - Cascading local mode and upgrade to Cascading 2.0.0
 
 This release upgrades to Cascading 2.0.0 (final) and introduces Cascading local
