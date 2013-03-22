@@ -27,7 +27,7 @@ Now install for local development, which will also allow you to run the samples:
 
 ## Running the Samples
 
-The cascading.jruby repository comes with a fairly extensive set of [example jobs](https://github.com/etsy/cascading.jruby/tree/master/samples) that do not ship with them gem.
+The cascading.jruby repository comes with a fairly extensive set of [example jobs](https://github.com/etsy/cascading.jruby/tree/master/samples) that do not ship with the gem.
 
 You can run them with (this will download Cascading and Hadoop jars into build/lib, a one-time process):
  
