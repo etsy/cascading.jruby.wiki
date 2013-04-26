@@ -1,3 +1,7 @@
+## 1.0.0 - Remove *args, Document, and Re-License, Stabilize Etsy API
+
+This release adds some much-needed documentation to the entire project while changing the contract of many methods.  The end result is an API targeted by the Cascading stack at Etsy.  In particular, use of *args is minimized, named options are well documented, but there are still some obvious warts like global registries and the tendency of job code to leak into the global namespace.
+
 ## 0.0.10 - Introduce Jading, cleanup, and library standardization
 
 This release removes the code associated with running jobs on a Hadoop cluster
