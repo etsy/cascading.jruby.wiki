@@ -45,7 +45,7 @@ The salient point being that once you have all the dependencies you need on the 
 
 # Resources
 
-* [cascading.jruby RDoc](http://rubydoc.info/gems/cascading.jruby/0.0.10/frames)
+* [cascading.jruby RDoc](http://www.rubydoc.info/gems/cascading.jruby/1.0.0/frames)
 * [Jading](https://github.com/etsy/jading)
 * [Cascading API](http://docs.cascading.org/cascading/2.0/javadoc/)
 * [Cascading User's Guide](http://docs.cascading.org/cascading/2.0/userguide/html/)
