@@ -27,7 +27,7 @@ Now install for local development, which will also allow you to run the samples:
 
 ## Running the Samples
 
-The cascading.jruby repository comes with a fairly extensive set of [example jobs](https://github.com/etsy/cascading.jruby/tree/master/samples) that do not ship with the gem.
+The cascading.jruby repository comes with a fairly extensive set of [example jobs](https://github.com/mrwalker/cascading.jruby/tree/master/samples) that do not ship with the gem.
 
 You can run them with (this will download Cascading and Hadoop jars into build/lib, a one-time process):
  
@@ -46,6 +46,6 @@ The salient point being that once you have all the dependencies you need on the 
 # Resources
 
 * [cascading.jruby RDoc](http://www.rubydoc.info/gems/cascading.jruby/1.0.0/frames)
-* [Jading](https://github.com/etsy/jading)
+* [Jading](https://github.com/mrwalker/jading)
 * [Cascading API](http://docs.cascading.org/cascading/2.0/javadoc/)
 * [Cascading User's Guide](http://docs.cascading.org/cascading/2.0/userguide/html/)
